@@ -59,7 +59,7 @@
 ║  BASE      Hyderabad, India  ⟨ 17°N 78°E ⟩              ║
 ║  ORBIT     520 km above the ordinary                     ║
 ║                                                          ║
-║  DEGREE    B.E. CS (AI & ML)  ◈  CGPA 8.78/10           ║
+║  DEGREE    B.E. CS (AI & ML)  ◈  CGPA 8.51/10           ║
 ║  PROD      100,000+ active users served                  ║
 ║  LATENCY   ▼25%  via API pipeline optimisation           ║
 ║  TOIL      ▼30%  via DevOps automation                   ║
